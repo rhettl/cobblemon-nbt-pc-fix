@@ -1,0 +1,4 @@
+# NBT PC Fix Tool - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+nbtlib>=2.0.4
